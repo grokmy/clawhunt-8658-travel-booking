@@ -1,0 +1,1574 @@
+{
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "cases": {
+    "initial": {
+      "filters": {},
+      "ids": [
+        "TR-376-01",
+        "TR-376-04",
+        "TR-376-07",
+        "TR-376-09",
+        "TR-376-02",
+        "TR-376-05",
+        "TR-376-08",
+        "TR-376-10",
+        "TR-376-03",
+        "TR-376-06",
+        "TR-376-11",
+        "TR-376-12"
+      ],
+      "count": 12,
+      "seats": 56,
+      "priceSummary": "¥680 – ¥3,680",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-01",
+          "destination": "云屿岛",
+          "duration": "4天3晚",
+          "date": "2027-03-05",
+          "price": "¥2,680",
+          "seats": "剩余 8 位"
+        },
+        {
+          "id": "TR-376-04",
+          "destination": "松岭谷",
+          "duration": "4天3晚",
+          "date": "2027-03-10",
+          "price": "¥2,280",
+          "seats": "剩余 6 位"
+        },
+        {
+          "id": "TR-376-07",
+          "destination": "赤砂原",
+          "duration": "3天2晚",
+          "date": "2027-03-15",
+          "price": "¥2,480",
+          "seats": "剩余 4 位"
+        },
+        {
+          "id": "TR-376-09",
+          "destination": "青溪镇",
+          "duration": "3天2晚",
+          "date": "2027-03-08",
+          "price": "¥1,680",
+          "seats": "剩余 9 位"
+        },
+        {
+          "id": "TR-376-02",
+          "destination": "云屿岛",
+          "duration": "3天2晚",
+          "date": "2027-03-12",
+          "price": "¥1,980",
+          "seats": "仅剩 3 位"
+        },
+        {
+          "id": "TR-376-05",
+          "destination": "松岭谷",
+          "duration": "2天1晚",
+          "date": "2027-03-20",
+          "price": "¥1,280",
+          "seats": "已满员"
+        },
+        {
+          "id": "TR-376-08",
+          "destination": "赤砂原",
+          "duration": "4天3晚",
+          "date": "2027-04-10",
+          "price": "¥2,980",
+          "seats": "剩余 7 位"
+        },
+        {
+          "id": "TR-376-10",
+          "destination": "青溪镇",
+          "duration": "2天1晚",
+          "date": "2027-04-01",
+          "price": "¥980",
+          "seats": "仅剩 2 位"
+        },
+        {
+          "id": "TR-376-03",
+          "destination": "云屿岛",
+          "duration": "5天4晚",
+          "date": "2027-04-02",
+          "price": "¥3,680",
+          "seats": "剩余 6 位"
+        },
+        {
+          "id": "TR-376-06",
+          "destination": "松岭谷",
+          "duration": "3天2晚",
+          "date": "2027-03-31",
+          "price": "¥1,880",
+          "seats": "剩余 5 位"
+        },
+        {
+          "id": "TR-376-11",
+          "destination": "青溪镇",
+          "duration": "4天3晚",
+          "date": "2027-03-25",
+          "price": "¥2,080",
+          "seats": "剩余 5 位"
+        },
+        {
+          "id": "TR-376-12",
+          "destination": "云屿岛",
+          "duration": "一日游",
+          "date": "2027-03-31",
+          "price": "¥680",
+          "seats": "仅剩 1 位"
+        }
+      ]
+    },
+    "destination": {
+      "filters": {
+        "destination": "云屿岛"
+      },
+      "ids": [
+        "TR-376-01",
+        "TR-376-02",
+        "TR-376-03",
+        "TR-376-12"
+      ],
+      "count": 4,
+      "seats": 18,
+      "priceSummary": "¥680 – ¥3,680",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-01",
+          "destination": "云屿岛",
+          "duration": "4天3晚",
+          "date": "2027-03-05",
+          "price": "¥2,680",
+          "seats": "剩余 8 位"
+        },
+        {
+          "id": "TR-376-02",
+          "destination": "云屿岛",
+          "duration": "3天2晚",
+          "date": "2027-03-12",
+          "price": "¥1,980",
+          "seats": "仅剩 3 位"
+        },
+        {
+          "id": "TR-376-03",
+          "destination": "云屿岛",
+          "duration": "5天4晚",
+          "date": "2027-04-02",
+          "price": "¥3,680",
+          "seats": "剩余 6 位"
+        },
+        {
+          "id": "TR-376-12",
+          "destination": "云屿岛",
+          "duration": "一日游",
+          "date": "2027-03-31",
+          "price": "¥680",
+          "seats": "仅剩 1 位"
+        }
+      ]
+    },
+    "destination-other": {
+      "filters": {
+        "destination": "赤砂原"
+      },
+      "ids": [
+        "TR-376-07",
+        "TR-376-08"
+      ],
+      "count": 2,
+      "seats": 11,
+      "priceSummary": "¥2,480 – ¥2,980",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-07",
+          "destination": "赤砂原",
+          "duration": "3天2晚",
+          "date": "2027-03-15",
+          "price": "¥2,480",
+          "seats": "剩余 4 位"
+        },
+        {
+          "id": "TR-376-08",
+          "destination": "赤砂原",
+          "duration": "4天3晚",
+          "date": "2027-04-10",
+          "price": "¥2,980",
+          "seats": "剩余 7 位"
+        }
+      ]
+    },
+    "date": {
+      "filters": {
+        "from": "2027-03-05",
+        "to": "2027-03-12"
+      },
+      "ids": [
+        "TR-376-01",
+        "TR-376-04",
+        "TR-376-09",
+        "TR-376-02"
+      ],
+      "count": 4,
+      "seats": 26,
+      "priceSummary": "¥1,680 – ¥2,680",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-01",
+          "destination": "云屿岛",
+          "duration": "4天3晚",
+          "date": "2027-03-05",
+          "price": "¥2,680",
+          "seats": "剩余 8 位"
+        },
+        {
+          "id": "TR-376-04",
+          "destination": "松岭谷",
+          "duration": "4天3晚",
+          "date": "2027-03-10",
+          "price": "¥2,280",
+          "seats": "剩余 6 位"
+        },
+        {
+          "id": "TR-376-09",
+          "destination": "青溪镇",
+          "duration": "3天2晚",
+          "date": "2027-03-08",
+          "price": "¥1,680",
+          "seats": "剩余 9 位"
+        },
+        {
+          "id": "TR-376-02",
+          "destination": "云屿岛",
+          "duration": "3天2晚",
+          "date": "2027-03-12",
+          "price": "¥1,980",
+          "seats": "仅剩 3 位"
+        }
+      ]
+    },
+    "date-from-only": {
+      "filters": {
+        "from": "2027-03-31"
+      },
+      "ids": [
+        "TR-376-08",
+        "TR-376-10",
+        "TR-376-03",
+        "TR-376-06",
+        "TR-376-12"
+      ],
+      "count": 5,
+      "seats": 21,
+      "priceSummary": "¥680 – ¥3,680",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-08",
+          "destination": "赤砂原",
+          "duration": "4天3晚",
+          "date": "2027-04-10",
+          "price": "¥2,980",
+          "seats": "剩余 7 位"
+        },
+        {
+          "id": "TR-376-10",
+          "destination": "青溪镇",
+          "duration": "2天1晚",
+          "date": "2027-04-01",
+          "price": "¥980",
+          "seats": "仅剩 2 位"
+        },
+        {
+          "id": "TR-376-03",
+          "destination": "云屿岛",
+          "duration": "5天4晚",
+          "date": "2027-04-02",
+          "price": "¥3,680",
+          "seats": "剩余 6 位"
+        },
+        {
+          "id": "TR-376-06",
+          "destination": "松岭谷",
+          "duration": "3天2晚",
+          "date": "2027-03-31",
+          "price": "¥1,880",
+          "seats": "剩余 5 位"
+        },
+        {
+          "id": "TR-376-12",
+          "destination": "云屿岛",
+          "duration": "一日游",
+          "date": "2027-03-31",
+          "price": "¥680",
+          "seats": "仅剩 1 位"
+        }
+      ]
+    },
+    "date-to-only": {
+      "filters": {
+        "to": "2027-03-08"
+      },
+      "ids": [
+        "TR-376-01",
+        "TR-376-09"
+      ],
+      "count": 2,
+      "seats": 17,
+      "priceSummary": "¥1,680 – ¥2,680",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-01",
+          "destination": "云屿岛",
+          "duration": "4天3晚",
+          "date": "2027-03-05",
+          "price": "¥2,680",
+          "seats": "剩余 8 位"
+        },
+        {
+          "id": "TR-376-09",
+          "destination": "青溪镇",
+          "duration": "3天2晚",
+          "date": "2027-03-08",
+          "price": "¥1,680",
+          "seats": "剩余 9 位"
+        }
+      ]
+    },
+    "price": {
+      "filters": {
+        "min": 2280,
+        "max": 2480
+      },
+      "ids": [
+        "TR-376-04",
+        "TR-376-07"
+      ],
+      "count": 2,
+      "seats": 10,
+      "priceSummary": "¥2,280 – ¥2,480",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-04",
+          "destination": "松岭谷",
+          "duration": "4天3晚",
+          "date": "2027-03-10",
+          "price": "¥2,280",
+          "seats": "剩余 6 位"
+        },
+        {
+          "id": "TR-376-07",
+          "destination": "赤砂原",
+          "duration": "3天2晚",
+          "date": "2027-03-15",
+          "price": "¥2,480",
+          "seats": "剩余 4 位"
+        }
+      ]
+    },
+    "price-min-only": {
+      "filters": {
+        "min": 2680
+      },
+      "ids": [
+        "TR-376-01",
+        "TR-376-08",
+        "TR-376-03"
+      ],
+      "count": 3,
+      "seats": 21,
+      "priceSummary": "¥2,680 – ¥3,680",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-01",
+          "destination": "云屿岛",
+          "duration": "4天3晚",
+          "date": "2027-03-05",
+          "price": "¥2,680",
+          "seats": "剩余 8 位"
+        },
+        {
+          "id": "TR-376-08",
+          "destination": "赤砂原",
+          "duration": "4天3晚",
+          "date": "2027-04-10",
+          "price": "¥2,980",
+          "seats": "剩余 7 位"
+        },
+        {
+          "id": "TR-376-03",
+          "destination": "云屿岛",
+          "duration": "5天4晚",
+          "date": "2027-04-02",
+          "price": "¥3,680",
+          "seats": "剩余 6 位"
+        }
+      ]
+    },
+    "price-max-only": {
+      "filters": {
+        "max": 980
+      },
+      "ids": [
+        "TR-376-10",
+        "TR-376-12"
+      ],
+      "count": 2,
+      "seats": 3,
+      "priceSummary": "¥680 – ¥980",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-10",
+          "destination": "青溪镇",
+          "duration": "2天1晚",
+          "date": "2027-04-01",
+          "price": "¥980",
+          "seats": "仅剩 2 位"
+        },
+        {
+          "id": "TR-376-12",
+          "destination": "云屿岛",
+          "duration": "一日游",
+          "date": "2027-03-31",
+          "price": "¥680",
+          "seats": "仅剩 1 位"
+        }
+      ]
+    },
+    "combo-a": {
+      "filters": {
+        "destination": "云屿岛",
+        "from": "2027-03-05",
+        "to": "2027-03-31",
+        "min": 1000,
+        "max": 2680
+      },
+      "ids": [
+        "TR-376-01",
+        "TR-376-02"
+      ],
+      "count": 2,
+      "seats": 11,
+      "priceSummary": "¥1,980 – ¥2,680",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-01",
+          "destination": "云屿岛",
+          "duration": "4天3晚",
+          "date": "2027-03-05",
+          "price": "¥2,680",
+          "seats": "剩余 8 位"
+        },
+        {
+          "id": "TR-376-02",
+          "destination": "云屿岛",
+          "duration": "3天2晚",
+          "date": "2027-03-12",
+          "price": "¥1,980",
+          "seats": "仅剩 3 位"
+        }
+      ]
+    },
+    "combo-b": {
+      "filters": {
+        "destination": "青溪镇",
+        "from": "2027-03-01",
+        "to": "2027-04-01",
+        "min": 980,
+        "max": 1680
+      },
+      "ids": [
+        "TR-376-09",
+        "TR-376-10"
+      ],
+      "count": 2,
+      "seats": 11,
+      "priceSummary": "¥980 – ¥1,680",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-09",
+          "destination": "青溪镇",
+          "duration": "3天2晚",
+          "date": "2027-03-08",
+          "price": "¥1,680",
+          "seats": "剩余 9 位"
+        },
+        {
+          "id": "TR-376-10",
+          "destination": "青溪镇",
+          "duration": "2天1晚",
+          "date": "2027-04-01",
+          "price": "¥980",
+          "seats": "仅剩 2 位"
+        }
+      ]
+    },
+    "empty": {
+      "filters": {
+        "destination": "云屿岛",
+        "min": 0,
+        "max": 100
+      },
+      "ids": [],
+      "count": 0,
+      "seats": 0,
+      "priceSummary": "—",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "没有找到符合条件的旅行线路\n\n试试放宽出发日期或价格范围，或选择其他目的地。\n\n重置筛选",
+      "cards": []
+    },
+    "reset": {
+      "filters": {},
+      "ids": [
+        "TR-376-01",
+        "TR-376-04",
+        "TR-376-07",
+        "TR-376-09",
+        "TR-376-02",
+        "TR-376-05",
+        "TR-376-08",
+        "TR-376-10",
+        "TR-376-03",
+        "TR-376-06",
+        "TR-376-11",
+        "TR-376-12"
+      ],
+      "count": 12,
+      "seats": 55,
+      "priceSummary": "¥680 – ¥3,680",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-01",
+          "destination": "云屿岛",
+          "duration": "4天3晚",
+          "date": "2027-03-05",
+          "price": "¥2,680",
+          "seats": "剩余 8 位"
+        },
+        {
+          "id": "TR-376-04",
+          "destination": "松岭谷",
+          "duration": "4天3晚",
+          "date": "2027-03-10",
+          "price": "¥2,280",
+          "seats": "剩余 6 位"
+        },
+        {
+          "id": "TR-376-07",
+          "destination": "赤砂原",
+          "duration": "3天2晚",
+          "date": "2027-03-15",
+          "price": "¥2,480",
+          "seats": "剩余 4 位"
+        },
+        {
+          "id": "TR-376-09",
+          "destination": "青溪镇",
+          "duration": "3天2晚",
+          "date": "2027-03-08",
+          "price": "¥1,680",
+          "seats": "剩余 9 位"
+        },
+        {
+          "id": "TR-376-02",
+          "destination": "云屿岛",
+          "duration": "3天2晚",
+          "date": "2027-03-12",
+          "price": "¥1,980",
+          "seats": "仅剩 2 位"
+        },
+        {
+          "id": "TR-376-05",
+          "destination": "松岭谷",
+          "duration": "2天1晚",
+          "date": "2027-03-20",
+          "price": "¥1,280",
+          "seats": "已满员"
+        },
+        {
+          "id": "TR-376-08",
+          "destination": "赤砂原",
+          "duration": "4天3晚",
+          "date": "2027-04-10",
+          "price": "¥2,980",
+          "seats": "剩余 7 位"
+        },
+        {
+          "id": "TR-376-10",
+          "destination": "青溪镇",
+          "duration": "2天1晚",
+          "date": "2027-04-01",
+          "price": "¥980",
+          "seats": "仅剩 2 位"
+        },
+        {
+          "id": "TR-376-03",
+          "destination": "云屿岛",
+          "duration": "5天4晚",
+          "date": "2027-04-02",
+          "price": "¥3,680",
+          "seats": "剩余 6 位"
+        },
+        {
+          "id": "TR-376-06",
+          "destination": "松岭谷",
+          "duration": "3天2晚",
+          "date": "2027-03-31",
+          "price": "¥1,880",
+          "seats": "剩余 5 位"
+        },
+        {
+          "id": "TR-376-11",
+          "destination": "青溪镇",
+          "duration": "4天3晚",
+          "date": "2027-03-25",
+          "price": "¥2,080",
+          "seats": "剩余 5 位"
+        },
+        {
+          "id": "TR-376-12",
+          "destination": "云屿岛",
+          "duration": "一日游",
+          "date": "2027-03-31",
+          "price": "¥680",
+          "seats": "仅剩 1 位"
+        }
+      ]
+    },
+    "sort-date": {
+      "filters": {
+        "sort": "date"
+      },
+      "ids": [
+        "TR-376-01",
+        "TR-376-09",
+        "TR-376-04",
+        "TR-376-02",
+        "TR-376-07",
+        "TR-376-05",
+        "TR-376-11",
+        "TR-376-06",
+        "TR-376-12",
+        "TR-376-10",
+        "TR-376-03",
+        "TR-376-08"
+      ],
+      "count": 12,
+      "seats": 55,
+      "priceSummary": "¥680 – ¥3,680",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-01",
+          "destination": "云屿岛",
+          "duration": "4天3晚",
+          "date": "2027-03-05",
+          "price": "¥2,680",
+          "seats": "剩余 8 位"
+        },
+        {
+          "id": "TR-376-09",
+          "destination": "青溪镇",
+          "duration": "3天2晚",
+          "date": "2027-03-08",
+          "price": "¥1,680",
+          "seats": "剩余 9 位"
+        },
+        {
+          "id": "TR-376-04",
+          "destination": "松岭谷",
+          "duration": "4天3晚",
+          "date": "2027-03-10",
+          "price": "¥2,280",
+          "seats": "剩余 6 位"
+        },
+        {
+          "id": "TR-376-02",
+          "destination": "云屿岛",
+          "duration": "3天2晚",
+          "date": "2027-03-12",
+          "price": "¥1,980",
+          "seats": "仅剩 2 位"
+        },
+        {
+          "id": "TR-376-07",
+          "destination": "赤砂原",
+          "duration": "3天2晚",
+          "date": "2027-03-15",
+          "price": "¥2,480",
+          "seats": "剩余 4 位"
+        },
+        {
+          "id": "TR-376-05",
+          "destination": "松岭谷",
+          "duration": "2天1晚",
+          "date": "2027-03-20",
+          "price": "¥1,280",
+          "seats": "已满员"
+        },
+        {
+          "id": "TR-376-11",
+          "destination": "青溪镇",
+          "duration": "4天3晚",
+          "date": "2027-03-25",
+          "price": "¥2,080",
+          "seats": "剩余 5 位"
+        },
+        {
+          "id": "TR-376-06",
+          "destination": "松岭谷",
+          "duration": "3天2晚",
+          "date": "2027-03-31",
+          "price": "¥1,880",
+          "seats": "剩余 5 位"
+        },
+        {
+          "id": "TR-376-12",
+          "destination": "云屿岛",
+          "duration": "一日游",
+          "date": "2027-03-31",
+          "price": "¥680",
+          "seats": "仅剩 1 位"
+        },
+        {
+          "id": "TR-376-10",
+          "destination": "青溪镇",
+          "duration": "2天1晚",
+          "date": "2027-04-01",
+          "price": "¥980",
+          "seats": "仅剩 2 位"
+        },
+        {
+          "id": "TR-376-03",
+          "destination": "云屿岛",
+          "duration": "5天4晚",
+          "date": "2027-04-02",
+          "price": "¥3,680",
+          "seats": "剩余 6 位"
+        },
+        {
+          "id": "TR-376-08",
+          "destination": "赤砂原",
+          "duration": "4天3晚",
+          "date": "2027-04-10",
+          "price": "¥2,980",
+          "seats": "剩余 7 位"
+        }
+      ]
+    },
+    "sort-price-asc": {
+      "filters": {
+        "sort": "price-asc"
+      },
+      "ids": [
+        "TR-376-12",
+        "TR-376-10",
+        "TR-376-05",
+        "TR-376-09",
+        "TR-376-06",
+        "TR-376-02",
+        "TR-376-11",
+        "TR-376-04",
+        "TR-376-07",
+        "TR-376-01",
+        "TR-376-08",
+        "TR-376-03"
+      ],
+      "count": 12,
+      "seats": 55,
+      "priceSummary": "¥680 – ¥3,680",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-12",
+          "destination": "云屿岛",
+          "duration": "一日游",
+          "date": "2027-03-31",
+          "price": "¥680",
+          "seats": "仅剩 1 位"
+        },
+        {
+          "id": "TR-376-10",
+          "destination": "青溪镇",
+          "duration": "2天1晚",
+          "date": "2027-04-01",
+          "price": "¥980",
+          "seats": "仅剩 2 位"
+        },
+        {
+          "id": "TR-376-05",
+          "destination": "松岭谷",
+          "duration": "2天1晚",
+          "date": "2027-03-20",
+          "price": "¥1,280",
+          "seats": "已满员"
+        },
+        {
+          "id": "TR-376-09",
+          "destination": "青溪镇",
+          "duration": "3天2晚",
+          "date": "2027-03-08",
+          "price": "¥1,680",
+          "seats": "剩余 9 位"
+        },
+        {
+          "id": "TR-376-06",
+          "destination": "松岭谷",
+          "duration": "3天2晚",
+          "date": "2027-03-31",
+          "price": "¥1,880",
+          "seats": "剩余 5 位"
+        },
+        {
+          "id": "TR-376-02",
+          "destination": "云屿岛",
+          "duration": "3天2晚",
+          "date": "2027-03-12",
+          "price": "¥1,980",
+          "seats": "仅剩 2 位"
+        },
+        {
+          "id": "TR-376-11",
+          "destination": "青溪镇",
+          "duration": "4天3晚",
+          "date": "2027-03-25",
+          "price": "¥2,080",
+          "seats": "剩余 5 位"
+        },
+        {
+          "id": "TR-376-04",
+          "destination": "松岭谷",
+          "duration": "4天3晚",
+          "date": "2027-03-10",
+          "price": "¥2,280",
+          "seats": "剩余 6 位"
+        },
+        {
+          "id": "TR-376-07",
+          "destination": "赤砂原",
+          "duration": "3天2晚",
+          "date": "2027-03-15",
+          "price": "¥2,480",
+          "seats": "剩余 4 位"
+        },
+        {
+          "id": "TR-376-01",
+          "destination": "云屿岛",
+          "duration": "4天3晚",
+          "date": "2027-03-05",
+          "price": "¥2,680",
+          "seats": "剩余 8 位"
+        },
+        {
+          "id": "TR-376-08",
+          "destination": "赤砂原",
+          "duration": "4天3晚",
+          "date": "2027-04-10",
+          "price": "¥2,980",
+          "seats": "剩余 7 位"
+        },
+        {
+          "id": "TR-376-03",
+          "destination": "云屿岛",
+          "duration": "5天4晚",
+          "date": "2027-04-02",
+          "price": "¥3,680",
+          "seats": "剩余 6 位"
+        }
+      ]
+    },
+    "sort-price-desc": {
+      "filters": {
+        "sort": "price-desc"
+      },
+      "ids": [
+        "TR-376-03",
+        "TR-376-08",
+        "TR-376-01",
+        "TR-376-07",
+        "TR-376-04",
+        "TR-376-11",
+        "TR-376-02",
+        "TR-376-06",
+        "TR-376-09",
+        "TR-376-05",
+        "TR-376-10",
+        "TR-376-12"
+      ],
+      "count": 12,
+      "seats": 55,
+      "priceSummary": "¥680 – ¥3,680",
+      "totalHint": "/ 共 12 条",
+      "error": "",
+      "empty": "",
+      "cards": [
+        {
+          "id": "TR-376-03",
+          "destination": "云屿岛",
+          "duration": "5天4晚",
+          "date": "2027-04-02",
+          "price": "¥3,680",
+          "seats": "剩余 6 位"
+        },
+        {
+          "id": "TR-376-08",
+          "destination": "赤砂原",
+          "duration": "4天3晚",
+          "date": "2027-04-10",
+          "price": "¥2,980",
+          "seats": "剩余 7 位"
+        },
+        {
+          "id": "TR-376-01",
+          "destination": "云屿岛",
+          "duration": "4天3晚",
+          "date": "2027-03-05",
+          "price": "¥2,680",
+          "seats": "剩余 8 位"
+        },
+        {
+          "id": "TR-376-07",
+          "destination": "赤砂原",
+          "duration": "3天2晚",
+          "date": "2027-03-15",
+          "price": "¥2,480",
+          "seats": "剩余 4 位"
+        },
+        {
+          "id": "TR-376-04",
+          "destination": "松岭谷",
+          "duration": "4天3晚",
+          "date": "2027-03-10",
+          "price": "¥2,280",
+          "seats": "剩余 6 位"
+        },
+        {
+          "id": "TR-376-11",
+          "destination": "青溪镇",
+          "duration": "4天3晚",
+          "date": "2027-03-25",
+          "price": "¥2,080",
+          "seats": "剩余 5 位"
+        },
+        {
+          "id": "TR-376-02",
+          "destination": "云屿岛",
+          "duration": "3天2晚",
+          "date": "2027-03-12",
+          "price": "¥1,980",
+          "seats": "仅剩 2 位"
+        },
+        {
+          "id": "TR-376-06",
+          "destination": "松岭谷",
+          "duration": "3天2晚",
+          "date": "2027-03-31",
+          "price": "¥1,880",
+          "seats": "剩余 5 位"
+        },
+        {
+          "id": "TR-376-09",
+          "destination": "青溪镇",
+          "duration": "3天2晚",
+          "date": "2027-03-08",
+          "price": "¥1,680",
+          "seats": "剩余 9 位"
+        },
+        {
+          "id": "TR-376-05",
+          "destination": "松岭谷",
+          "duration": "2天1晚",
+          "date": "2027-03-20",
+          "price": "¥1,280",
+          "seats": "已满员"
+        },
+        {
+          "id": "TR-376-10",
+          "destination": "青溪镇",
+          "duration": "2天1晚",
+          "date": "2027-04-01",
+          "price": "¥980",
+          "seats": "仅剩 2 位"
+        },
+        {
+          "id": "TR-376-12",
+          "destination": "云屿岛",
+          "duration": "一日游",
+          "date": "2027-03-31",
+          "price": "¥680",
+          "seats": "仅剩 1 位"
+        }
+      ]
+    }
+  },
+  "tests": {
+    "initial": {
+      "passed": true
+    },
+    "destination": {
+      "passed": true
+    },
+    "date": {
+      "passed": true
+    },
+    "price": {
+      "passed": true
+    },
+    "combined": {
+      "passed": true
+    },
+    "detail": {
+      "passed": true
+    },
+    "return-state": {
+      "passed": true
+    },
+    "over-capacity": {
+      "passed": true
+    },
+    "invalid-travelers": {
+      "passed": true
+    },
+    "booking-success": {
+      "passed": true
+    },
+    "remaining-capacity": {
+      "passed": true
+    },
+    "persistence": {
+      "passed": true
+    },
+    "cancel": {
+      "passed": true
+    },
+    "sold-out": {
+      "passed": true
+    },
+    "empty-invalid-filters": {
+      "passed": true
+    },
+    "reset-sort": {
+      "passed": true
+    },
+    "mobile": {
+      "passed": true
+    },
+    "data-driven-and-recovery": {
+      "passed": true
+    },
+    "local-resources": {
+      "passed": true
+    },
+    "layout": {
+      "passed": true
+    }
+  },
+  "screenshots": [
+    "verification/01-initial.png",
+    "verification/02-trip-list.png",
+    "verification/03-filter-destination.png",
+    "verification/04-filter-date.png",
+    "verification/05-filter-price.png",
+    "verification/06-filter-combined-a.png",
+    "verification/07-filter-combined-b.png",
+    "verification/08-itinerary-detail.png",
+    "verification/09-return-preserved.png",
+    "verification/10-booking-rejected.png",
+    "verification/11-booking-invalid.png",
+    "verification/12-booking-preview.png",
+    "verification/13-booking-success.png",
+    "verification/14-booking-remaining-rejected.png",
+    "verification/15-booking-last-seat.png",
+    "verification/16-my-bookings.png",
+    "verification/17-booking-cancelled.png",
+    "verification/18-sold-out.png",
+    "verification/19-empty-results.png",
+    "verification/20-invalid-filters.png",
+    "verification/21-sort-price-desc.png",
+    "verification/22-mobile-home.png",
+    "verification/23-mobile-list.png",
+    "verification/24-mobile-detail.png",
+    "verification/25-mobile-booking.png",
+    "verification/26-alternate-data.png",
+    "verification/27-load-error.png"
+  ],
+  "bookings": {
+    "rejected": {
+      "message": "预订未提交：出行人数超过剩余名额，当前仅剩 3 位。请减少人数。",
+      "seats": "3",
+      "total": "¥7,920",
+      "stored": [],
+      "records": [],
+      "navCount": 0
+    },
+    "success": {
+      "message": "已提交 · 预订编号 BK-0001，2 人，合计 ¥3,960。可在“我的预订”中查看或取消。",
+      "seats": "1",
+      "total": "¥1,980",
+      "stored": [
+        {
+          "id": "BK-0001",
+          "trip_id": "TR-376-02",
+          "travelers": 2,
+          "unit_price": 1980,
+          "total": 3960,
+          "status": "submitted"
+        }
+      ],
+      "records": [
+        {
+          "id": "BK-0001",
+          "total": "¥3,960",
+          "status": "已提交",
+          "text": "BK-0001 · TR-376-02\n南湾星空 · 海岛露营之旅\n\n2027.03.12 出发 · 2 人\n\n¥3,960\n已提交\n取消预订"
+        }
+      ],
+      "navCount": 1
+    },
+    "rejectedAgain": {
+      "message": "预订未提交：出行人数超过剩余名额，当前仅剩 1 位。请减少人数。",
+      "seats": "1",
+      "total": "¥3,960",
+      "stored": [
+        {
+          "id": "BK-0001",
+          "trip_id": "TR-376-02",
+          "travelers": 2,
+          "unit_price": 1980,
+          "total": 3960,
+          "status": "submitted"
+        }
+      ],
+      "records": [
+        {
+          "id": "BK-0001",
+          "total": "¥3,960",
+          "status": "已提交",
+          "text": "BK-0001 · TR-376-02\n南湾星空 · 海岛露营之旅\n\n2027.03.12 出发 · 2 人\n\n¥3,960\n已提交\n取消预订"
+        }
+      ],
+      "navCount": 1
+    },
+    "exact": {
+      "message": "已提交 · 预订编号 BK-0002，1 人，合计 ¥1,980。可在“我的预订”中查看或取消。",
+      "seats": "0",
+      "total": "¥1,980",
+      "stored": [
+        {
+          "id": "BK-0001",
+          "trip_id": "TR-376-02",
+          "travelers": 2,
+          "unit_price": 1980,
+          "total": 3960,
+          "status": "submitted"
+        },
+        {
+          "id": "BK-0002",
+          "trip_id": "TR-376-02",
+          "travelers": 1,
+          "unit_price": 1980,
+          "total": 1980,
+          "status": "submitted"
+        }
+      ],
+      "records": [
+        {
+          "id": "BK-0002",
+          "total": "¥1,980",
+          "status": "已提交",
+          "text": "BK-0002 · TR-376-02\n南湾星空 · 海岛露营之旅\n\n2027.03.12 出发 · 1 人\n\n¥1,980\n已提交\n取消预订"
+        },
+        {
+          "id": "BK-0001",
+          "total": "¥3,960",
+          "status": "已提交",
+          "text": "BK-0001 · TR-376-02\n南湾星空 · 海岛露营之旅\n\n2027.03.12 出发 · 2 人\n\n¥3,960\n已提交\n取消预订"
+        }
+      ],
+      "navCount": 2
+    },
+    "reloaded": {
+      "message": "",
+      "seats": "0",
+      "total": "¥1,980",
+      "stored": [
+        {
+          "id": "BK-0001",
+          "trip_id": "TR-376-02",
+          "travelers": 2,
+          "unit_price": 1980,
+          "total": 3960,
+          "status": "submitted"
+        },
+        {
+          "id": "BK-0002",
+          "trip_id": "TR-376-02",
+          "travelers": 1,
+          "unit_price": 1980,
+          "total": 1980,
+          "status": "submitted"
+        }
+      ],
+      "records": [
+        {
+          "id": "BK-0002",
+          "total": "¥1,980",
+          "status": "已提交",
+          "text": "BK-0002 · TR-376-02\n南湾星空 · 海岛露营之旅\n\n2027.03.12 出发 · 1 人\n\n¥1,980\n已提交\n取消预订"
+        },
+        {
+          "id": "BK-0001",
+          "total": "¥3,960",
+          "status": "已提交",
+          "text": "BK-0001 · TR-376-02\n南湾星空 · 海岛露营之旅\n\n2027.03.12 出发 · 2 人\n\n¥3,960\n已提交\n取消预订"
+        }
+      ],
+      "navCount": 2
+    },
+    "cancelled": {
+      "message": "",
+      "seats": "0",
+      "total": "¥1,980",
+      "stored": [
+        {
+          "id": "BK-0001",
+          "trip_id": "TR-376-02",
+          "travelers": 2,
+          "unit_price": 1980,
+          "total": 3960,
+          "status": "cancelled"
+        },
+        {
+          "id": "BK-0002",
+          "trip_id": "TR-376-02",
+          "travelers": 1,
+          "unit_price": 1980,
+          "total": 1980,
+          "status": "submitted"
+        }
+      ],
+      "records": [
+        {
+          "id": "BK-0002",
+          "total": "¥1,980",
+          "status": "已提交",
+          "text": "BK-0002 · TR-376-02\n南湾星空 · 海岛露营之旅\n\n2027.03.12 出发 · 1 人\n\n¥1,980\n已提交\n取消预订"
+        },
+        {
+          "id": "BK-0001",
+          "total": "¥3,960",
+          "status": "已取消",
+          "text": "BK-0001 · TR-376-02\n南湾星空 · 海岛露营之旅\n\n2027.03.12 出发 · 2 人\n\n¥3,960\n已取消"
+        }
+      ],
+      "navCount": 1,
+      "notice": "已取消预订 BK-0001，恢复 2 个名额。",
+      "cardSeats": "仅剩 2 位"
+    }
+  },
+  "requests": [
+    "/app/index.html",
+    "/app/styles.css",
+    "/app/app.js",
+    "/assets/trips.json"
+  ],
+  "destinations": [
+    "云屿岛",
+    "松岭谷",
+    "赤砂原",
+    "青溪镇"
+  ],
+  "visual": {
+    "brand": "山海拾光",
+    "nav": [
+      "探索线路",
+      "预订须知",
+      "我的预订"
+    ],
+    "background": "rgb(246, 244, 236)",
+    "hero": "rgb(23, 76, 64)",
+    "columns": 3,
+    "svgs": 14,
+    "svgErrors": 0
+  },
+  "layout": {
+    "01-initial": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "02-trip-list": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "03-filter-destination": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "04-filter-date": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "05-filter-price": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "06-filter-combined-a": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "07-filter-combined-b": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "08-itinerary-detail": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "09-return-preserved": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "10-booking-rejected": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "11-booking-invalid": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "12-booking-preview": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "13-booking-success": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "14-booking-remaining-rejected": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "15-booking-last-seat": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "16-my-bookings": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "17-booking-cancelled": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "18-sold-out": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "19-empty-results": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "20-invalid-filters": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "21-sort-price-desc": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "22-mobile-home": {
+      "issues": [],
+      "width": 390,
+      "blank": false
+    },
+    "23-mobile-list": {
+      "issues": [],
+      "width": 390,
+      "blank": false
+    },
+    "24-mobile-detail": {
+      "issues": [],
+      "width": 390,
+      "blank": false
+    },
+    "25-mobile-booking": {
+      "issues": [],
+      "width": 390,
+      "blank": false
+    },
+    "26-alternate-data": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    },
+    "27-load-error": {
+      "issues": [],
+      "width": 1440,
+      "blank": false
+    }
+  },
+  "detail": {
+    "id": "TR-376-01",
+    "title": "潮汐之间 · 云屿岛慢生活",
+    "facts": [
+      "2027.03.05",
+      "2027.03.08",
+      "4 天",
+      "8 / 8 位"
+    ],
+    "days": [
+      {
+        "date": "第 1 天 · 2027.03.05",
+        "description": "抵达云屿港，入住海岸旅舍，沿旧灯塔看日落"
+      },
+      {
+        "date": "第 2 天 · 2027.03.06",
+        "description": "乘小艇前往南湾，参加潮间带自然观察"
+      },
+      {
+        "date": "第 3 天 · 2027.03.07",
+        "description": "骑行环岛西岸，在盐田村体验制盐工坊"
+      },
+      {
+        "date": "第 4 天 · 2027.03.08",
+        "description": "晨间散步后返回云屿港，结束行程"
+      }
+    ],
+    "context": "目的地：云屿岛 ｜ 出发日期：2027-03-05 至 2027-03-31 ｜ 每人价格：¥1,000 至 ¥2,680 · 2 条结果",
+    "listHidden": true
+  },
+  "invalidTravelers": [
+    {
+      "value": "",
+      "message": "出行人数必须是大于或等于 1 的整数。",
+      "count": 0
+    },
+    {
+      "value": "0",
+      "message": "出行人数必须是大于或等于 1 的整数。",
+      "count": 0
+    },
+    {
+      "value": "-1",
+      "message": "出行人数必须是大于或等于 1 的整数。",
+      "count": 0
+    },
+    {
+      "value": "1.5",
+      "message": "出行人数必须是大于或等于 1 的整数。",
+      "count": 0
+    }
+  ],
+  "previewTotal": "¥3,960",
+  "invalidFilters": [
+    {
+      "filters": {
+        "from": "2027-04-01",
+        "to": "2027-03-01"
+      },
+      "error": "最早出发日期不能晚于最晚出发日期，请调整日期区间。"
+    },
+    {
+      "filters": {
+        "min": 3000,
+        "max": 1000
+      },
+      "error": "最低价格不能高于最高价格，请调整价格区间。"
+    },
+    {
+      "filters": {
+        "min": -1
+      },
+      "error": "价格必须是大于或等于 0 的数字。"
+    }
+  ],
+  "mobileColumns": 1,
+  "replacement": {
+    "ids": [
+      "TEST-ALT-01"
+    ],
+    "count": 1,
+    "seats": 4,
+    "priceSummary": "¥1,234",
+    "totalHint": "/ 共 1 条",
+    "error": "",
+    "empty": "",
+    "cards": [
+      {
+        "id": "TEST-ALT-01",
+        "destination": "测试海湾",
+        "duration": "2天1晚",
+        "date": "2028-02-28",
+        "price": "¥1,234",
+        "seats": "剩余 4 位"
+      }
+    ],
+    "destinations": [
+      "测试海湾"
+    ]
+  },
+  "consoleErrors": []
+}

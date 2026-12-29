@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="山海拾光：按目的地、出发日期和价格筛选旅行线路，查看每日行程并提交预订。">
+  <title>山海拾光 · 旅行线路预订</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:,">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#trips">跳到线路列表</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" id="brand" href="#home" aria-label="山海拾光首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M7 29 17 13l7 10 4-6 6 12Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="27" cy="11" r="3.5" fill="currentColor"/></svg>
+        </span>
+        <span><strong>山海拾光</strong><small>SHANHAI JOURNEYS</small></span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#trips" id="nav-trips">探索线路</a>
+        <a href="#guide" id="nav-guide">预订须知</a>
+        <a href="#bookings" id="nav-bookings">我的预订 <span class="nav-count" id="nav-count">0</span></a>
+      </nav>
+      <span class="season">2027 · 春日慢旅行</span>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="wrap hero-section" id="list-top">
+      <div class="hero">
+        <div class="hero-art" id="hero-art" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow light"><span></span> 把日子交给远方</p>
+          <h1>去山海之间，<br><em>慢慢走一程。</em></h1>
+          <p class="hero-desc">从海岛潮声到森林晨雾，选一条让自己<br class="desktop-break">慢下来的路线，收藏一段难忘的旅程。</p>
+          <a class="btn hero-btn" href="#trips" id="hero-cta">寻找我的下一站 <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span aria-hidden="true">✦</span> 小团出行 · 本地体验 · 每日行程清晰透明</div>
+      </div>
+    </section>
+
+    <section class="wrap list-area" id="trips" aria-labelledby="list-title">
+      <div id="list-view">
+        <form class="filters" id="filter-form" novalidate aria-label="筛选旅行线路">
+          <fieldset>
+            <legend>目的地</legend>
+            <label class="sr-only" for="destination">目的地</label>
+            <select id="destination"><option value="">全部目的地</option></select>
+          </fieldset>
+          <fieldset class="range">
+            <legend>出发日期</legend>
+            <div class="pair">
+              <input id="date-from" type="date" aria-label="最早出发日期">
+              <span>—</span>
+              <input id="date-to" type="date" aria-label="最晚出发日期">
+            </div>
+          </fieldset>
+          <fieldset class="range price-range">
+            <legend>每人价格（人民币）</legend>
+            <div class="pair">
+              <input id="price-min" type="number" min="0" step="any" placeholder="最低价" aria-label="最低价格">
+              <span>—</span>
+              <input id="price-max" type="number" min="0" step="any" placeholder="最高价" aria-label="最高价格">
+            </div>
+          </fieldset>
+          <button type="button" class="reset" id="reset-filters">重置筛选</button>
+          <p class="filter-error" id="filter-error" role="alert" hidden></p>
+        </form>
+
+        <div class="results-head">
+          <div>
+            <p class="eyebrow">FIND YOUR OWN PACE</p>
+            <h2 id="list-title">精选旅行线路</h2>
+          </div>
+          <div class="sort-wrap">
+            <label for="sort">排序</label>
+            <select id="sort">
+              <option value="default">推荐顺序</option>
+              <option value="date">出发日期由早到晚</option>
+              <option value="price-asc">价格由低到高</option>
+              <option value="price-desc">价格由高到低</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="summary" id="summary" aria-live="polite" aria-atomic="true">
+          <span>找到 <strong id="result-count">0</strong> 条线路 <span id="total-hint"></span></span>
+          <span>当前结果剩余名额 <strong id="seat-count">0</strong> 位</span>
+          <span>每人价格 <strong id="price-summary">—</strong></span>
+        </div>
+        <div class="active-filters" id="active-filters"></div>
+        <div class="grid" id="trip-grid" aria-busy="true"><p>正在加载旅行线路…</p></div>
+      </div>
+
+      <section id="detail-view" class="detail-view" hidden aria-labelledby="detail-title"></section>
+    </section>
+
+    <section class="wrap bookings-section" id="bookings" aria-labelledby="bookings-title">
+      <div class="section-title-row">
+        <div><p class="eyebrow">YOUR JOURNEYS</p><h2 id="bookings-title">我的预订</h2></div>
+        <span class="muted">仅保存在当前浏览器</span>
+      </div>
+      <div id="booking-notice" class="notice" role="status" aria-live="polite" hidden></div>
+      <div id="booking-list"></div>
+    </section>
+
+    <section class="wrap guide" id="guide" aria-labelledby="guide-title">
+      <div>
+        <p class="eyebrow">BEFORE YOU GO</p>
+        <h2 id="guide-title">安心出发，先了解这些</h2>
+      </div>
+      <div class="guide-grid">
+        <article><span>01</span><h3>自由组合筛选</h3><p>目的地、出发日期和价格可同时筛选。日期和价格区间包含两端边界，留空表示不限制。</p></article>
+        <article><span>02</span><h3>清晰的行程与费用</h3><p>所有价格均为每人人民币价格。预订合计 = 每人价格 × 出行人数，包含全程体验、住宿与当地交通。</p></article>
+        <article><span>03</span><h3>名额实时更新</h3><p>出行人数须为 1 至剩余名额之间的整数。取消预订会恢复对应名额。本站为演示站，不收取任何费用。</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>山海拾光 · 每一程，都值得慢慢记住</span>
+      <span>演示网站 · 所有目的地、线路和预订数据均为虚构</span>
+    </div>
+  </footer>
+  <noscript><p class="wrap">请启用 JavaScript 以查看和预订旅行线路。</p></noscript>
+</body>
+</html>

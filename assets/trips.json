@@ -1,0 +1,298 @@
+[
+  {
+    "trip_id": "TR-376-01",
+    "destination": "云屿岛",
+    "title": "潮汐之间 · 云屿岛慢生活",
+    "start_date": "2027-03-05",
+    "days": 4,
+    "price": 2680,
+    "seats": 8,
+    "theme": "island",
+    "itinerary": [
+      {
+        "day": 1,
+        "description": "抵达云屿港，入住海岸旅舍，沿旧灯塔看日落"
+      },
+      {
+        "day": 2,
+        "description": "乘小艇前往南湾，参加潮间带自然观察"
+      },
+      {
+        "day": 3,
+        "description": "骑行环岛西岸，在盐田村体验制盐工坊"
+      },
+      {
+        "day": 4,
+        "description": "晨间散步后返回云屿港，结束行程"
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-376-04",
+    "destination": "松岭谷",
+    "title": "云杉漫步 · 松岭森林徒步",
+    "start_date": "2027-03-10",
+    "days": 4,
+    "price": 2280,
+    "seats": 6,
+    "theme": "forest",
+    "itinerary": [
+      {
+        "day": 1,
+        "description": "抵达松岭村，领取徒步地图"
+      },
+      {
+        "day": 2,
+        "description": "沿云杉步道前往镜湖"
+      },
+      {
+        "day": 3,
+        "description": "探访高山草甸与森林木屋"
+      },
+      {
+        "day": 4,
+        "description": "村内早餐后返程"
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-376-07",
+    "destination": "赤砂原",
+    "title": "沙丘日落 · 赤砂原驼队行",
+    "start_date": "2027-03-15",
+    "days": 3,
+    "price": 2480,
+    "seats": 4,
+    "theme": "desert",
+    "itinerary": [
+      {
+        "day": 1,
+        "description": "抵达赤砂驿站，参观当地集市"
+      },
+      {
+        "day": 2,
+        "description": "驼队穿越沙丘，入住星空营地"
+      },
+      {
+        "day": 3,
+        "description": "观赏日出后返回驿站"
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-376-09",
+    "destination": "青溪镇",
+    "title": "水巷人家 · 青溪手作之旅",
+    "start_date": "2027-03-08",
+    "days": 3,
+    "price": 1680,
+    "seats": 9,
+    "theme": "town",
+    "itinerary": [
+      {
+        "day": 1,
+        "description": "抵达青溪镇，夜游石桥水巷"
+      },
+      {
+        "day": 2,
+        "description": "参加蓝染与竹编手作课"
+      },
+      {
+        "day": 3,
+        "description": "晨市漫步后离镇"
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-376-02",
+    "destination": "云屿岛",
+    "title": "南湾星空 · 海岛露营之旅",
+    "start_date": "2027-03-12",
+    "days": 3,
+    "price": 1980,
+    "seats": 3,
+    "theme": "island",
+    "itinerary": [
+      {
+        "day": 1,
+        "description": "抵达南湾营地，搭建帐篷并参加日落野餐"
+      },
+      {
+        "day": 2,
+        "description": "海岸徒步与浮潜体验，夜间星空观测"
+      },
+      {
+        "day": 3,
+        "description": "整理营地，乘船返回港口"
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-376-05",
+    "destination": "松岭谷",
+    "title": "镜湖晨雾 · 周末自然行",
+    "start_date": "2027-03-20",
+    "days": 2,
+    "price": 1280,
+    "seats": 0,
+    "theme": "forest",
+    "itinerary": [
+      {
+        "day": 1,
+        "description": "抵达镜湖，参加森林辨识活动"
+      },
+      {
+        "day": 2,
+        "description": "清晨观察镜湖晨雾后返程"
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-376-08",
+    "destination": "赤砂原",
+    "title": "峡谷风声 · 赤砂地质探索",
+    "start_date": "2027-04-10",
+    "days": 4,
+    "price": 2980,
+    "seats": 7,
+    "theme": "desert",
+    "itinerary": [
+      {
+        "day": 1,
+        "description": "抵达赤砂原，地质导览"
+      },
+      {
+        "day": 2,
+        "description": "徒步进入风蚀峡谷"
+      },
+      {
+        "day": 3,
+        "description": "探访绿洲与古井"
+      },
+      {
+        "day": 4,
+        "description": "峡谷晨间拍摄后返程"
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-376-10",
+    "destination": "青溪镇",
+    "title": "茶山初芽 · 青溪采茶行",
+    "start_date": "2027-04-01",
+    "days": 2,
+    "price": 980,
+    "seats": 2,
+    "theme": "town",
+    "itinerary": [
+      {
+        "day": 1,
+        "description": "抵达青溪茶山，体验采茶"
+      },
+      {
+        "day": 2,
+        "description": "制茶工坊与品茶后返程"
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-376-03",
+    "destination": "云屿岛",
+    "title": "白沙环礁 · 云屿深度游",
+    "start_date": "2027-04-02",
+    "days": 5,
+    "price": 3680,
+    "seats": 6,
+    "theme": "island",
+    "itinerary": [
+      {
+        "day": 1,
+        "description": "抵达云屿岛，办理入住"
+      },
+      {
+        "day": 2,
+        "description": "探访北岸礁石与村落市集"
+      },
+      {
+        "day": 3,
+        "description": "乘船环游白沙环礁"
+      },
+      {
+        "day": 4,
+        "description": "自由活动与海边手工艺课"
+      },
+      {
+        "day": 5,
+        "description": "退房并前往港口"
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-376-06",
+    "destination": "松岭谷",
+    "title": "春溪入谷 · 山野摄影行",
+    "start_date": "2027-03-31",
+    "days": 3,
+    "price": 1880,
+    "seats": 5,
+    "theme": "forest",
+    "itinerary": [
+      {
+        "day": 1,
+        "description": "抵达松岭谷，拍摄村落黄昏"
+      },
+      {
+        "day": 2,
+        "description": "溪谷徒步与瀑布摄影"
+      },
+      {
+        "day": 3,
+        "description": "森林晨拍后返程"
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-376-11",
+    "destination": "青溪镇",
+    "title": "春日水乡 · 青溪轻骑行",
+    "start_date": "2027-03-25",
+    "days": 4,
+    "price": 2080,
+    "seats": 5,
+    "theme": "town",
+    "itinerary": [
+      {
+        "day": 1,
+        "description": "抵达青溪镇，入住庭院旅舍"
+      },
+      {
+        "day": 2,
+        "description": "骑行环游稻田与溪岸"
+      },
+      {
+        "day": 3,
+        "description": "乘乌篷船探访上游村落"
+      },
+      {
+        "day": 4,
+        "description": "古桥晨拍后返程"
+      }
+    ]
+  },
+  {
+    "trip_id": "TR-376-12",
+    "destination": "云屿岛",
+    "title": "北岬灯塔 · 海风一日行",
+    "start_date": "2027-03-31",
+    "days": 1,
+    "price": 680,
+    "seats": 1,
+    "theme": "island",
+    "itinerary": [
+      {
+        "day": 1,
+        "description": "上午沿北岬海岸步行至灯塔，下午乘船返回"
+      }
+    ]
+  }
+]

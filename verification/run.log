@@ -1,0 +1,68 @@
+Clean verification: copied the delivery into a ZIP, extracted it into a new temporary directory, and ran the browser checks there with a clean environment. The server command below is the documented python3 -m http.server command, using an available local port.
+2026-12-29 03:24:57 CT Package root: 8658
+2026-12-29 03:24:57 CT Start command: python3 -m http.server 44317 --bind 127.0.0.1
+2026-12-29 03:24:57 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:24:57] "GET /app/index.html HTTP/1.1" 200 -
+2026-12-29 03:24:58 CT Browser: Chrome 157.0.8103.78; fresh isolated browser context
+2026-12-29 03:24:58 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:24:58] "GET /app/index.html HTTP/1.1" 200 -
+2026-12-29 03:24:58 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:24:58] "GET /app/styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 03:24:58] "GET /app/app.js HTTP/1.1" 200 -
+2026-12-29 03:24:58 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:24:58] "GET /assets/trips.json HTTP/1.1" 200 -
+2026-12-29 03:24:59 CT SCREENSHOT verification/01-initial.png
+2026-12-29 03:24:59 CT SCREENSHOT verification/02-trip-list.png
+2026-12-29 03:24:59 CT PASS initial
+2026-12-29 03:25:00 CT SCREENSHOT verification/03-filter-destination.png
+2026-12-29 03:25:00 CT PASS destination
+2026-12-29 03:25:00 CT SCREENSHOT verification/04-filter-date.png
+2026-12-29 03:25:00 CT PASS date
+2026-12-29 03:25:01 CT SCREENSHOT verification/05-filter-price.png
+2026-12-29 03:25:01 CT PASS price
+2026-12-29 03:25:01 CT SCREENSHOT verification/06-filter-combined-a.png
+2026-12-29 03:25:02 CT SCREENSHOT verification/07-filter-combined-b.png
+2026-12-29 03:25:02 CT PASS combined
+2026-12-29 03:25:02 CT SCREENSHOT verification/08-itinerary-detail.png
+2026-12-29 03:25:02 CT PASS detail
+2026-12-29 03:25:03 CT SCREENSHOT verification/09-return-preserved.png
+2026-12-29 03:25:03 CT PASS return-state
+2026-12-29 03:25:03 CT SCREENSHOT verification/10-booking-rejected.png
+2026-12-29 03:25:03 CT PASS over-capacity
+2026-12-29 03:25:04 CT SCREENSHOT verification/11-booking-invalid.png
+2026-12-29 03:25:04 CT PASS invalid-travelers
+2026-12-29 03:25:04 CT SCREENSHOT verification/12-booking-preview.png
+2026-12-29 03:25:05 CT SCREENSHOT verification/13-booking-success.png
+2026-12-29 03:25:05 CT PASS booking-success
+2026-12-29 03:25:05 CT SCREENSHOT verification/14-booking-remaining-rejected.png
+2026-12-29 03:25:06 CT SCREENSHOT verification/15-booking-last-seat.png
+2026-12-29 03:25:06 CT PASS remaining-capacity
+2026-12-29 03:25:06 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:25:06] "GET /app/index.html HTTP/1.1" 304 -
+2026-12-29 03:25:06 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:25:06] "GET /app/styles.css HTTP/1.1" 304 -
+2026-12-29 03:25:06 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:25:06] "GET /app/app.js HTTP/1.1" 304 -
+2026-12-29 03:25:06 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:25:06] "GET /assets/trips.json HTTP/1.1" 200 -
+2026-12-29 03:25:06 CT SCREENSHOT verification/16-my-bookings.png
+2026-12-29 03:25:06 CT PASS persistence
+2026-12-29 03:25:06 CT SCREENSHOT verification/17-booking-cancelled.png
+2026-12-29 03:25:06 CT PASS cancel
+2026-12-29 03:25:07 CT SCREENSHOT verification/18-sold-out.png
+2026-12-29 03:25:07 CT PASS sold-out
+2026-12-29 03:25:07 CT SCREENSHOT verification/19-empty-results.png
+2026-12-29 03:25:08 CT SCREENSHOT verification/20-invalid-filters.png
+2026-12-29 03:25:08 CT PASS empty-invalid-filters
+2026-12-29 03:25:08 CT SCREENSHOT verification/21-sort-price-desc.png
+2026-12-29 03:25:08 CT PASS reset-sort
+2026-12-29 03:25:09 CT SCREENSHOT verification/22-mobile-home.png
+2026-12-29 03:25:09 CT SCREENSHOT verification/23-mobile-list.png
+2026-12-29 03:25:10 CT SCREENSHOT verification/24-mobile-detail.png
+2026-12-29 03:25:10 CT SCREENSHOT verification/25-mobile-booking.png
+2026-12-29 03:25:10 CT PASS mobile
+2026-12-29 03:25:10 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:25:10] "GET /app/index.html HTTP/1.1" 200 -
+2026-12-29 03:25:10 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:25:10] "GET /app/styles.css HTTP/1.1" 200 -
+2026-12-29 03:25:10 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:25:10] "GET /app/app.js HTTP/1.1" 200 -
+2026-12-29 03:25:10 CT SCREENSHOT verification/26-alternate-data.png
+2026-12-29 03:25:11 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:25:11] "GET /app/index.html HTTP/1.1" 200 -
+2026-12-29 03:25:11 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:25:11] "GET /app/styles.css HTTP/1.1" 200 -
+2026-12-29 03:25:11 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:25:11] "GET /app/app.js HTTP/1.1" 200 -
+2026-12-29 03:25:11 CT SCREENSHOT verification/27-load-error.png
+2026-12-29 03:25:11 CT SERVER 127.0.0.1 - - [29/Dec/2026 03:25:11] "GET /assets/trips.json HTTP/1.1" 200 -
+2026-12-29 03:25:11 CT PASS data-driven-and-recovery
+2026-12-29 03:25:11 CT PASS local-resources
+2026-12-29 03:25:11 CT PASS layout
+2026-12-29 03:25:11 CT Browser verification: PASS

@@ -1,0 +1,224 @@
+PASS unique trip identifiers
+PASS TR-376-01 required fields
+PASS TR-376-01 itinerary day count
+PASS TR-376-04 required fields
+PASS TR-376-04 itinerary day count
+PASS TR-376-07 required fields
+PASS TR-376-07 itinerary day count
+PASS TR-376-09 required fields
+PASS TR-376-09 itinerary day count
+PASS TR-376-02 required fields
+PASS TR-376-02 itinerary day count
+PASS TR-376-05 required fields
+PASS TR-376-05 itinerary day count
+PASS TR-376-08 required fields
+PASS TR-376-08 itinerary day count
+PASS TR-376-10 required fields
+PASS TR-376-10 itinerary day count
+PASS TR-376-03 required fields
+PASS TR-376-03 itinerary day count
+PASS TR-376-06 required fields
+PASS TR-376-06 itinerary day count
+PASS TR-376-11 required fields
+PASS TR-376-11 itinerary day count
+PASS TR-376-12 required fields
+PASS TR-376-12 itinerary day count
+PASS initial filtered identifiers
+PASS initial result count
+PASS initial remaining seats sum
+PASS initial price range
+PASS initial card contents
+PASS initial manual identifiers
+PASS destination filtered identifiers
+PASS destination result count
+PASS destination remaining seats sum
+PASS destination price range
+PASS destination card contents
+PASS destination manual identifiers
+PASS destination-other filtered identifiers
+PASS destination-other result count
+PASS destination-other remaining seats sum
+PASS destination-other price range
+PASS destination-other card contents
+PASS destination-other manual identifiers
+PASS date filtered identifiers
+PASS date result count
+PASS date remaining seats sum
+PASS date price range
+PASS date card contents
+PASS date manual identifiers
+PASS date-from-only filtered identifiers
+PASS date-from-only result count
+PASS date-from-only remaining seats sum
+PASS date-from-only price range
+PASS date-from-only card contents
+PASS date-to-only filtered identifiers
+PASS date-to-only result count
+PASS date-to-only remaining seats sum
+PASS date-to-only price range
+PASS date-to-only card contents
+PASS price filtered identifiers
+PASS price result count
+PASS price remaining seats sum
+PASS price price range
+PASS price card contents
+PASS price manual identifiers
+PASS price-min-only filtered identifiers
+PASS price-min-only result count
+PASS price-min-only remaining seats sum
+PASS price-min-only price range
+PASS price-min-only card contents
+PASS price-max-only filtered identifiers
+PASS price-max-only result count
+PASS price-max-only remaining seats sum
+PASS price-max-only price range
+PASS price-max-only card contents
+PASS combo-a filtered identifiers
+PASS combo-a result count
+PASS combo-a remaining seats sum
+PASS combo-a price range
+PASS combo-a card contents
+PASS combo-a manual identifiers
+PASS combo-b filtered identifiers
+PASS combo-b result count
+PASS combo-b remaining seats sum
+PASS combo-b price range
+PASS combo-b card contents
+PASS combo-b manual identifiers
+PASS empty filtered identifiers
+PASS empty result count
+PASS empty remaining seats sum
+PASS empty price range
+PASS empty card contents
+PASS empty manual identifiers
+PASS reset filtered identifiers
+PASS reset result count
+PASS reset remaining seats sum
+PASS reset price range
+PASS reset card contents
+PASS sort-date filtered identifiers
+PASS sort-date result count
+PASS sort-date remaining seats sum
+PASS sort-date price range
+PASS sort-date card contents
+PASS sort-price-asc filtered identifiers
+PASS sort-price-asc result count
+PASS sort-price-asc remaining seats sum
+PASS sort-price-asc price range
+PASS sort-price-asc card contents
+PASS sort-price-desc filtered identifiers
+PASS sort-price-desc result count
+PASS sort-price-desc remaining seats sum
+PASS sort-price-desc price range
+PASS sort-price-desc card contents
+PASS all filter cases recorded
+PASS all manual cases observed
+PASS destinations derived from data
+PASS initial total seats
+PASS initial trip count
+PASS detail identifier
+PASS detail start date
+PASS detail end date
+PASS detail end date manual
+PASS detail daily itinerary
+PASS rejected stored bookings
+PASS rejected displayed booking records
+PASS rejected active booking count
+PASS rejected detail remaining seats
+PASS success stored bookings
+PASS success displayed booking records
+PASS success active booking count
+PASS success detail remaining seats
+PASS rejectedAgain stored bookings
+PASS rejectedAgain displayed booking records
+PASS rejectedAgain active booking count
+PASS rejectedAgain detail remaining seats
+PASS exact stored bookings
+PASS exact displayed booking records
+PASS exact active booking count
+PASS exact detail remaining seats
+PASS reloaded stored bookings
+PASS reloaded displayed booking records
+PASS reloaded active booking count
+PASS reloaded detail remaining seats
+PASS cancelled stored bookings
+PASS cancelled displayed booking records
+PASS cancelled active booking count
+PASS cancelled card remaining seats
+PASS booking preview total
+PASS booking manual total
+PASS rejected rejection message
+PASS rejectedAgain rejection message
+PASS success success message
+PASS exact success message
+PASS invalid traveler attempts
+PASS invalid travelers ''
+PASS invalid travelers message ''
+PASS invalid travelers '0'
+PASS invalid travelers message '0'
+PASS invalid travelers '-1'
+PASS invalid travelers message '-1'
+PASS invalid travelers '1.5'
+PASS invalid travelers message '1.5'
+PASS file exists: README.md
+PASS file exists: brief/原始需求.md
+PASS file exists: assets/reference.png
+PASS file exists: assets/trips.json
+PASS file exists: app/index.html
+PASS file exists: app/app.js
+PASS file exists: app/styles.css
+PASS file exists: rubric.md
+PASS file exists: SOURCES.md
+PASS file exists: BUILD.md
+PASS file exists: LICENSE
+PASS valid PNG: assets/reference.png
+PASS valid PNG: verification/01-initial.png
+PASS valid PNG: verification/02-trip-list.png
+PASS valid PNG: verification/03-filter-destination.png
+PASS valid PNG: verification/04-filter-date.png
+PASS valid PNG: verification/05-filter-price.png
+PASS valid PNG: verification/06-filter-combined-a.png
+PASS valid PNG: verification/07-filter-combined-b.png
+PASS valid PNG: verification/08-itinerary-detail.png
+PASS valid PNG: verification/09-return-preserved.png
+PASS valid PNG: verification/10-booking-rejected.png
+PASS valid PNG: verification/11-booking-invalid.png
+PASS valid PNG: verification/12-booking-preview.png
+PASS valid PNG: verification/13-booking-success.png
+PASS valid PNG: verification/14-booking-remaining-rejected.png
+PASS valid PNG: verification/15-booking-last-seat.png
+PASS valid PNG: verification/16-my-bookings.png
+PASS valid PNG: verification/17-booking-cancelled.png
+PASS valid PNG: verification/18-sold-out.png
+PASS valid PNG: verification/19-empty-results.png
+PASS valid PNG: verification/20-invalid-filters.png
+PASS valid PNG: verification/21-sort-price-desc.png
+PASS valid PNG: verification/22-mobile-home.png
+PASS valid PNG: verification/23-mobile-list.png
+PASS valid PNG: verification/24-mobile-detail.png
+PASS valid PNG: verification/25-mobile-booking.png
+PASS valid PNG: verification/26-alternate-data.png
+PASS valid PNG: verification/27-load-error.png
+PASS browser tests present
+PASS browser test: initial
+PASS browser test: destination
+PASS browser test: date
+PASS browser test: price
+PASS browser test: combined
+PASS browser test: detail
+PASS browser test: return-state
+PASS browser test: over-capacity
+PASS browser test: invalid-travelers
+PASS browser test: booking-success
+PASS browser test: remaining-capacity
+PASS browser test: persistence
+PASS browser test: cancel
+PASS browser test: sold-out
+PASS browser test: empty-invalid-filters
+PASS browser test: reset-sort
+PASS browser test: mobile
+PASS browser test: data-driven-and-recovery
+PASS browser test: local-resources
+PASS browser test: layout
+
+222 checks, 222 passed, 0 failed
