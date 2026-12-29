@@ -2,7 +2,7 @@
 
 ## Setup
 1. Download the fixed commit archive (no login):  
-   https://github.com/grokmy/clawhunt-8658-travel-booking/archive/REPLACE_SHA.zip
+   https://github.com/grokmy/clawhunt-8658-travel-booking/archive/cf3dab38a24cbb31850d317d295a313d163185e9.zip
 2. Unzip into a clean directory. Required top-level entries: `brief/`, `assets/`, `app/`, `rubric.md`, `BUILD.md`, `SOURCES.md`, `LICENSE`, `README.md`, `TRACEABILITY.md`, `verification/`.
 3. From that directory run: `python3 -m http.server 8000 --bind 127.0.0.1`
 4. Open http://127.0.0.1:8000/app/index.html
