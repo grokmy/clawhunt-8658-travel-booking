@@ -11,7 +11,7 @@
 
 | 编号 | 类别 | 判定条件 | 结果 | 证据 |
 | --- | --- | --- | --- | --- |
-| V1 | 视觉 | 在 1440×900 视口中，页面是否与 assets/reference.png 一致：顶部品牌与三项导航、深绿色旅行主视觉、横向筛选区、三列线路卡片？ | 是 | [01-initial.png](01-initial.png) |
+| V1 | 视觉 | 在 1440×900 视口中，页面是否落实 assets/reference.png 设计稿意图：顶部品牌与三项导航、深绿色旅行主视觉、横向筛选区、三列线路卡片？ | 是 | [01-initial.png](01-initial.png) |
 | V2 | 视觉 | 页面是否采用米白背景、深绿色主色和暖色强调，且全部插画正常显示？ | 是 | [01-initial.png](01-initial.png)、[02-trip-list.png](02-trip-list.png) |
 | V3 | 视觉 | 列表、筛选、详情、预订成功和失败状态下，主要内容是否均非空白且没有重叠？ | 是 | [02-trip-list.png](02-trip-list.png)、[08-itinerary-detail.png](08-itinerary-detail.png)、[10-booking-rejected.png](10-booking-rejected.png)、[13-booking-success.png](13-booking-success.png) |
 | V4 | 视觉 | 在 390×844 手机视口中，列表和详情是否均无横向溢出，卡片是否变为单列？ | 是 | [22-mobile-home.png](22-mobile-home.png)、[23-mobile-list.png](23-mobile-list.png)、[24-mobile-detail.png](24-mobile-detail.png)、[25-mobile-booking.png](25-mobile-booking.png) |
