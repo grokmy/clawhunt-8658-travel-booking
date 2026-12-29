@@ -10,6 +10,7 @@
 | 线路数据 | `assets/trips.json` | 为本题自行编写的完全虚构数据；目的地、线路、价格、日期和名额均为虚构 |
 | 参考图 | `assets/reference.png` | 由本包原创页面在浏览器中渲染生成的设计参考图（1440×1400），用于展示初始桌面布局 |
 | 页面插画与图标 | `app/app.js`、`app/index.html` 中的 SVG | 为本题自行编写的矢量图形，由浏览器本地绘制 |
+| 根目录入口、单文件构建脚本和单文件成品、需求追踪表 | `index.html`、`build_standalone.py`、`standalone.html`、`TRACEABILITY.md` | 为本题自行编写，或从本包原创网站和数据生成 |
 | 网站代码 | `app/index.html`、`app/app.js`、`app/styles.css` | 为本题自行编写的原生 HTML、CSS、JavaScript |
 | 验收标准与说明文档 | `rubric.md`、`BUILD.md`、`README.md`、`SOURCES.md` | 为本题自行编写 |
 | 手算底稿与验证代码 | `verification/manual-calculations.md`、`verification/check.py`、`verification/browser-test.cjs` | 为本题自行编写 |

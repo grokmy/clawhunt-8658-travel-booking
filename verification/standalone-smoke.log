@@ -1,0 +1,8 @@
+PASS initial list: 12 trips
+PASS combined filter: TR-376-01, TR-376-02
+PASS overbooking rejected
+PASS two travelers: total 3960
+PASS booking persists after reload
+PASS mobile width: no horizontal overflow
+PASS no browser errors and no network requests
+7 smoke tests passed

@@ -43,3 +43,23 @@ python3 verification/check.py
 ```
 
 浏览器测试会自行启动本地服务器，使用全新的浏览器上下文，并更新 `verification/` 中的记录和截图。
+
+## 单文件离线版本
+
+仓库中的 `standalone.html` 内嵌了 HTML、CSS、JavaScript 和 `assets/trips.json` 的数据，可直接双击打开。它使用独立的浏览器存储键，预订记录与标准版本分开。标准版本 `app/index.html` 仍在启动时读取 `assets/trips.json`。
+
+修改 `app/` 或 `assets/trips.json` 后重新生成：
+
+```sh
+python3 build_standalone.py
+python3 build_standalone.py --check
+```
+
+复测单文件版本或在线演示（依赖可选的 Playwright Core）：
+
+```sh
+PLAYWRIGHT_CORE=/tmp/travel-test-tools/node_modules/playwright-core CHROME_PATH=/usr/bin/google-chrome node verification/smoke-test.cjs
+PLAYWRIGHT_CORE=/tmp/travel-test-tools/node_modules/playwright-core CHROME_PATH=/usr/bin/google-chrome node verification/smoke-test.cjs https://grokmy.github.io/clawhunt-8658-travel-booking/app/index.html
+```
+
+单文件版本的实际测试记录见 `verification/standalone-smoke.log`。
